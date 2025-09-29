@@ -1,4 +1,4 @@
-Feature: This feature will search and compile a youtubers recent videos
+Feature: This feature will search and compile a youtubers recent videos with a maximum amount of 27
 
   #    Background
   Background:
