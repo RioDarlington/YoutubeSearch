@@ -15,7 +15,7 @@ public class PropertiesReader
     {
         try
         {
-            properties.load(new FileInputStream(getCurrentDirectory()+"\\src\\main\\resources\\runtime.properties"));
+            properties.load(new FileInputStream(getCurrentDirectory()+"\\runtime.properties"));
         }
         catch (FileNotFoundException e)
         {
