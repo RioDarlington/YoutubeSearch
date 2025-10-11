@@ -47,7 +47,9 @@ public class Homepage extends DriverManager
         webDriver.findElement(SEARCHBOX).sendKeys(input.getYoutuber());
         webDriver.findElement(SEARCHBOX).sendKeys(Keys.ENTER);
         webDriver.findElement(FILTERS).click();
+        sleep(1);
         webDriver.findElement(CHANNELS_BUTTON).click();
+        sleep(1);
         webDriver.findElement(CHANNELS).click();
         sleep(2);
         webDriver.findElement(VIDEOS).click();
