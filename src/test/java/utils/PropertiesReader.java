@@ -5,6 +5,8 @@ import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.util.Properties;
 
+import static utils.StringUtils.getCurrentDirectory;
+
 public class PropertiesReader
 {
    public static Properties properties = new Properties();
@@ -13,7 +15,7 @@ public class PropertiesReader
     {
         try
         {
-            properties.load(new FileInputStream("C:\\Users\\Rio\\IdeaProjects\\AI Conversation\\src\\main\\resources\\runtime.properties"));
+            properties.load(new FileInputStream(getCurrentDirectory()+"\\src\\main\\resources\\runtime.properties"));
         }
         catch (FileNotFoundException e)
         {

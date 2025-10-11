@@ -3,10 +3,12 @@ package utils;
 import java.io.*;
 import java.util.Scanner;
 
+import static utils.StringUtils.getCurrentDirectory;
+
 public class FileUtils
 {
 
-    static File file = new File("C:\\Users\\Rio\\IdeaProjects\\YoutubeSearch\\Storage.txt");
+    static File file = new File(getCurrentDirectory()+"\\Storage.txt");
     public static void store(String store)
     {
 
