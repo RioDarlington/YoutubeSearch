@@ -27,6 +27,7 @@ public class DriverManager
             switch (browser) {
                 case "chrome":
                     ChromeOptions options = new ChromeOptions();
+                    options.addArguments("start-maximized");
                     //options.addArguments("--headless");
                     webDriver = new ChromeDriver(options);
                     break;
